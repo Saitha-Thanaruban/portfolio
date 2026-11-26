@@ -1,0 +1,195 @@
+/* Overall styling */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+font-family: "Fira Sans", Arial, sans-serif;
+color: #000000;
+
+background-color: #FFFFFF;
+margin: 0;
+}
+
+
+/* Header */
+
+header {
+    padding: 1.25rem;
+    padding-bottom: 2.75rem;
+}
+
+h1 {
+    font-size: 1.875rem;
+    font-weight: 400;
+    margin-top: 0.625rem;
+    margin-bottom: 2rem;
+    line-height: 1.2;
+}
+
+header p {
+    font-size: 1rem;
+    line-height: 1.2;
+    color: #4D4D4D;
+}
+
+/* Device cost and image */
+.device-infomation {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 1rem;
+align-items: center;
+margin-top: 3rem;
+}
+
+
+/* Cost amount */
+
+.device-infomation h2 {
+    color: #5050FF;
+    font-size: 1.625rem;
+    font-weight: 400;
+    
+    margin-bottom: 0;
+}
+
+/* Cost paragraph */
+
+.device-infomation p {
+    font-size: 1rem;
+    color: #000000;
+    margin-top: 0.25rem;
+}
+
+.device-image {
+ background-color: #B3B3B3;
+width: 100%;
+ aspect-ratio: 1 / 1;
+}
+
+/* Navigation  grey box */
+nav {
+    background-color: #B3B3B3;
+    text-align: center;
+    padding: 0.5rem;
+    display:grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap:0.5rem;
+    
+   
+    
+}
+
+/* Navigation title */
+nav p {
+    margin: 0;
+    padding: 0.75rem;
+    font-size: 1.25rem;
+    grid-column: 1/4;
+    text-align:center
+}
+
+/* Navigation links */
+nav a {
+ display: inline-block;
+background-color: #FFFFFF;
+color: #000000;
+text-align: center;
+font-size: 0.9375rem;
+padding: 0.75rem 0.4rem;
+    
+}
+
+nav a:hover {
+    background-color: #5050FF;
+    color: #FFFFFF;
+}
+
+nav a:focus {
+    background-color: #5050FF;
+    color: #FFFFFF;
+}
+
+/* Main body content  */
+
+main {
+padding: 1rem;
+}
+
+main section {
+    margin-bottom: 1.5rem;
+}
+
+/* Information for Users and Makers */
+
+main h2 {
+    font-size: 1.875rem;
+    font-weight: 400;
+    font-style: italic;
+    margin-bottom: 1rem;
+}
+.who {
+text-align: right; /* for making the text who is it for to right alignment*/
+}
+.who p{
+margin-left:auto;
+}
+
+/* About the Device, Who is it for, How to Use, Makers Information, Build Instructions */
+
+h3 {
+    font-size: 1.5rem;
+    font-weight: 400;
+    font-style: italic;
+    color: #5050FF;
+    margin-bottom: 0.5rem;
+}
+
+/* Skills required, Print time, Assembly time, Tools needed */
+
+h4 {
+    font-size: 1.25rem;
+    font-weight: 400;
+    margin-bottom: 0.25rem;
+}
+
+/* Main paragraphs */
+
+main p {
+    font-size: 0.875rem;
+    line-height: 1.3;
+    color: #4D4D4D;
+    margin-top: 0.5rem;
+    max-width: 42rem;
+}
+
+/* Makers information values */
+#makers h4 + p {
+    font-size: 1rem;
+    margin-top: 0;
+    margin-bottom: 2rem;
+}
+
+/* Back to Top */
+main > a {
+    display: block;
+    width: 8rem;
+    padding: 0.5rem;
+    margin-top: 2rem ;
+    text-align: center;
+    color: #5050FF;
+    margin-left: auto;
+
+    border: 1px solid #B3B3B3;
+}
+
+main > a:hover {
+background-color: #5050FF;
+color: #FFFFFF;
+}
+
+main > a:focus {
+background-color: #5050FF;
+color: #FFFFFF;
+}
