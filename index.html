@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sai Thanaruban — UI/UX Portfolio</title>
+  <meta name="description" content="Portfolio of Saitha Thanaruban, an Interactive Arts and Technology student at Simon Fraser University, exploring UI/UX design, research, and front-end development.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html">Sai.</a>
+    <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">
+      <span class="visually-hidden">Menu</span>
+      <span class="nav-toggle__bars"></span>
+    </button>
+    <nav class="primary-nav" id="site-nav" data-nav aria-label="Primary">
+      <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="index.html#work">Work</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" class="home-stage">
+    <div class="home-frame">
+      <section class="hero-card" aria-labelledby="intro-heading">
+        <div class="hero-copy">
+          <p class="kicker">Hello, I'm Sai</p>
+          <h1 id="intro-heading">Designing thoughtful digital experiences.</h1>
+          <p class="lede">I'm Saitha Thanaruban, an Interactive Arts and Technology student at Simon Fraser University. I'm interested in creating clear, accessible and engaging digital experiences through UI/UX design, research and front-end development.</p>
+          <div class="btn-row">
+            <a class="btn btn--navy" href="#work">View My Work</a>
+            <a class="btn btn--ghost" href="mailto:sta225@sfu.ca">Get in Touch</a>
+          </div>
+        </div>
+        <div class="stage">
+          <div class="laptop">
+            <div class="laptop__lid">
+              <img src="images/figma-wireframes.png" alt="Figma wireframes for the Assistive Tools website">
+            </div>
+            <div class="laptop__base"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="work" aria-labelledby="work-heading">
+        <div class="section-head">
+          <div>
+            <p class="kicker">Portfolio</p>
+            <h2 id="work-heading">Selected Work</h2>
+          </div>
+        </div>
+        <div class="project-grid">
+          <a class="project-card" href="assistive-tools.html">
+            <div class="project-card__media">
+              <img src="images/figma-wireframes.png" alt="Figma wireframes for the Assistive Tools website" loading="lazy">
+            </div>
+            <div class="project-card__body">
+              <p class="eyebrow">Project 01 · UI Design / Responsive Web Development</p>
+              <h3>Assistive Tools</h3>
+              <p>Designing and developing a responsive information website for 3D-printed assistive devices.</p>
+              <ul class="tags" aria-label="Project tools">
+                <li class="tag">Figma</li>
+                <li class="tag">UI Design</li>
+                <li class="tag">HTML</li>
+                <li class="tag">CSS</li>
+                <li class="tag">Responsive Design</li>
+              </ul>
+              <span class="text-link">View Case Study <span class="arrow" aria-hidden="true">→</span></span>
+            </div>
+          </a>
+
+          <a class="project-card" href="google-maps.html">
+            <div class="project-card__media">
+              <img src="images/Maps.jpg" alt="Greyscale Google Maps view of Metro Vancouver" loading="lazy">
+            </div>
+            <div class="project-card__body">
+              <p class="eyebrow">Project 02 · UX Research / Interaction Design</p>
+              <h3>Google Maps: Greyscale Weekend</h3>
+              <p>Exploring how removing colour affects navigation, information recognition and usability in Google Maps.</p>
+              <ul class="tags" aria-label="Project methods">
+                <li class="tag">UX Research</li>
+                <li class="tag">Diary Study</li>
+                <li class="tag">Accessibility</li>
+                <li class="tag">Interaction Design</li>
+              </ul>
+              <span class="text-link">View Case Study <span class="arrow" aria-hidden="true">→</span></span>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <section class="section" id="about" aria-labelledby="about-heading">
+        <div class="about-band about-band--copy">
+          <div class="about-copy">
+            <h2 id="about-heading">A little about me</h2>
+            <p>I'm a BSc Interactive Arts and Technology student at Simon Fraser University with an interest in user-centred design, interaction design and web development. I enjoy understanding how people interact with digital products and translating those insights into clear, thoughtful experiences.</p>
+            <ul class="skill-list" aria-label="Skills">
+              <li>Figma</li>
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>Java</li>
+              <li>Adobe Photoshop</li>
+              <li>VS Code</li>
+              <li>UI Design</li>
+              <li>UX Research</li>
+              <li>Responsive Web Design</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="contact" aria-labelledby="contact-heading">
+        <div class="contact-grid">
+          <div class="contact-card">
+            <p class="kicker">Contact</p>
+            <h2 id="contact-heading" class="block-title">Let's create something meaningful.</h2>
+            <p class="lede">I'm currently exploring co-op opportunities in UI/UX design, interaction design and web development.</p>
+          </div>
+          <div class="contact-card">
+            <h3>Email</h3>
+            <p><a href="mailto:sta225@sfu.ca">sta225@sfu.ca</a></p>
+            <div class="contact-actions">
+              <a class="btn btn--navy" href="mailto:sta225@sfu.ca">Email Sai</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="site-footer">
+        <p>Saitha Thanaruban · Interactive Arts and Technology, Simon Fraser University · <a href="mailto:sta225@sfu.ca">sta225@sfu.ca</a></p>
+      </footer>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
